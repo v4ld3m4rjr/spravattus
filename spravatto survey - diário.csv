@@ -1,0 +1,45 @@
+A,,B,C,D,E,,F,G,H,I,J,K,L,M,N,O,,P,,Notas Adicionais
+Data,sessões spravatto,Sono (Horas),Sono (Nota App),Stress (App 0-100),FC Repouso (bpm),HRV,Energia (0-10),Humor Depre (0-10),Euforia/Mania (0-10),Irritabilidade (0-10),Ansiedade (0-10),Pensam. Obsessivos (0-10),Sobrecarga Sensorial (0-10),Masking Social (0-10),Risco Suicídio (0-10),Tomou Meds?,Exercícios,Notas do Dia,A. Sono & Dados do App (Amazfit),
+"sexta-feira, 12 de dezembro de 2025",,9,5,70,59,32,4,4,1,4,8,5,6,8,7,sim,sim,,,"8: ""Elétrico"", produtivo demais, inquieto."
+"sábado, 13 de dezembro de 2025",,7,6,75,62,34,4,5,1,3,8,3,6,7,6,sim,não,,,"10: Mania. Pensamento voando, não consegue ficar sentado, sensação de poder ou agitação perigosa."
+"domingo, 14 de dezembro de 2025",,11,7,80,58,34,3,5,1,4,8,5,7,7,3,sim,não,,,Humor Depre (0-10):
+"segunda-feira, 15 de dezembro de 2025",,8,6,75,59,36,3,5,1,3,7,4,6,8,2,sim,sim,,,0: Bem/Estável.
+"terça-feira, 16 de dezembro de 2025",,8,8,75,61,32,4,5,1,3,8,3,5,7,2,sim,não,,,"5: Desânimo, ""vida cinza"", perda de prazer leve."
+"quarta-feira, 17 de dezembro de 2025",sim,7,7,70,57,34,3,5,1,2,8,6,5,7,3,sim,sim,letargico,,"10: Dor emocional insuportável, choro incontrolável ou paralisia na cama."
+"quinta-feira, 18 de dezembro de 2025",,8,7,70,57,35,3,4,1,3,8,5,6,7,3,sim,não,,,Euforia/Mania (0-10):
+"sexta-feira, 19 de dezembro de 2025",,9,8,80,53,44,4,5,1,2,7,4,7,7,2,sim,não,,,0: Calmo.
+"sábado, 20 de dezembro de 2025",,9,7,70,55,32,4,5,1,3,7,3,7,7,1,sim,não,,,"5: Mais feliz que o normal, muito otimista."
+"domingo, 21 de dezembro de 2025",,9,8,80,65,34,3,5,1,4,8,4,7,8,1,sim,não,,,"10: Sensação de ser invencível, Deus ou grandiosidade delirante."
+"segunda-feira, 22 de dezembro de 2025",sim,6,5,75,57,38,4,5,2,4,9,4,7,8,2,sim,não,,,Irritabilidade (0-10):
+"terça-feira, 23 de dezembro de 2025",,5,6,75,58,42,3,5,1,3,9,3,8,8,2,sim,sim,,,0: Paciência total.
+"quarta-feira, 24 de dezembro de 2025",,9,7,85,57,39,3,5,1,3,8,3,8,7,2,sim,sim,,,"5: Pavio curto, respostas ríspidas."
+"quinta-feira, 25 de dezembro de 2025",,6,7,80,58,39,3,3,1,2,7,4,7,7,2,sim,não,,,"10: Explosivo, vontade de quebrar coisas ou agredir."
+"sexta-feira, 26 de dezembro de 2025",sim,5,6,78,58,38,3,4,3,5,8,5,6,7,3,sim,não,,,C. Ansiedade & Neurodivergência (TOC/TEA)
+"sábado, 27 de dezembro de 2025",,7,8,70,63,34,3,3,1,3,8,4,7,7,2,sim,não,,,Ansiedade (0-10):
+"domingo, 28 de dezembro de 2025",,8,7,75,58,40,3,4,0,2,9,4,8,5,1,sim,não,,,0: Relaxado.
+"segunda-feira, 29 de dezembro de 2025",,9,7,75,60,40,4,2,1,3,8,4,8,5,1,sim,sim,,,"5: Tensão muscular, preocupação de fundo constante."
+"terça-feira, 30 de dezembro de 2025",sim,7,8,75,59,42,3,5,2,3,9,3,7,5,3,sim,não,,,"10: Ataque de Pânico. Taquicardia, medo de morrer/perder controle."
+"quarta-feira, 31 de dezembro de 2025",,10,7,70,64,36,4,3,1,4,8,3,8,6,1,sim,não,,,Pensam. Obsessivos (0-10) - TOC:
+"quinta-feira, 1 de janeiro de 2026",,9,7,70,57,41,3,4,1,4,7,3,7,7,1,sim,não,,,0: Mente limpa.
+"sexta-feira, 2 de janeiro de 2026",sim,6,6,75,55,44,3,5,3,5,9,4,7,4,2,sim,não,,,"5: O pensamento vem e incomoda, mas consigo mudar o foco."
+"sábado, 3 de janeiro de 2026",,9,7,70,57,39,3,2,1,3,7,4,8,6,1,sim,não,,,"10: O pensamento grita na cabeça o dia todo, impossível ignorar (Tortura mental)."
+"domingo, 4 de janeiro de 2026",,8,7,80,57,50,3,3,1,2,8,3,8,6,1,sim,não,,,Sobrecarga Sensorial (0-10) - Autismo:
+"segunda-feira, 5 de janeiro de 2026",,9,8,85,52,46,4,4,1,3,8,3,8,5,1,sim,sim,,,0: Confortável.
+"terça-feira, 6 de janeiro de 2026",,8,8,85,62,33,3,3,2,3,9,4,7,5,1,sim,não,,,"5: Luzes ou sons irritam, preciso usar fone ou óculos."
+"quarta-feira, 7 de janeiro de 2026",sim,7,7,80,58,35,2,5,3,5,8,3,8,2,1,sim,não,letargico,,"10: Meltdown/Shutdown. Dor física com barulho, cérebro ""desliga"" ou explode."
+"quinta-feira, 8 de janeiro de 2026",,7,6,78,57,41,1,2,1,3,8,1,8,2,0,sim,sim,letargico,,Masking Social (0-10) - Autismo:
+"sexta-feira, 9 de janeiro de 2026",,7,7,50,57,38,1,3,0,4,8,4,9,3,0,sim,não,,,0: Fui eu mesmo 100%.
+"sábado, 10 de janeiro de 2026",,7,8,70,55,41,3,4,3,4,7,3,9,2,0,sim,não,,,"5: ""Atuação"" social padrão de trabalho."
+"domingo, 11 de janeiro de 2026",,7,7,65,55,42,4,4,2,3,7,2,9,4,1,sim,não,,,"10: Exaustão por fingir ser normal. Sinto-me uma farsa. ""Ressaca social"" imediata."
+"segunda-feira, 12 de janeiro de 2026",sim,8,8,63,52,41,2,4,1,5,7,3,7,5,3,sim,não,,,D. Segurança
+"terça-feira, 13 de janeiro de 2026",,7,8,65,57,37,2,5,0,6,6,3,9,5,4,sim,não,,,Risco Suicídio (0-10):
+"quarta-feira, 14 de janeiro de 2026",,7,7,65,58,34,1,6,0,7,8,10,10,6,7,sim,não,letargico,,0: Nenhum (Vontade de viver).
+"quinta-feira, 15 de janeiro de 2026",sim,7,6,58,53,45,1,6,0,6,8,9,10,7,7,sim,não,letargico,,"3: Passivo (""Queria dormir e não acordar"", sem planejar)."
+"sexta-feira, 16 de janeiro de 2026",,11,7,58,52,39,1,4,0,5,7,5,8,7,2,sim,não,letargico,,"7: Ativo (""Penso em como faria""). Busque ajuda."
+"sábado, 17 de janeiro de 2026",,10,9,59,55,46,2,3,0,4,7,4,7,5,3,sim,não,,,
+,,,,,,,,,,,,,,,,,,,,Como preencher (Guia Rápido):
+,,,,,,,,,,,,,,,,,,,,"Colunas C, D, E: Olhe direto no seu Amazfit Bip. Se Stress > 80 e Energia > 8 = Alerta Vermelho (Misto/Mania)."
+,,,,,,,,,,,,,,,,,,,,"Coluna F (Energia): 0=Exausto, 5=Normal, 10=Elétrico (Bipolar)."
+,,,,,,,,,,,,,,,,,,,,"Coluna H (Euforia): Diferente de estar feliz. É estar ""acelerado""."
+,,,,,,,,,,,,,,,,,,,,Coluna K (Obsessões): Pensamentos intrusivos do TOC.
+,,,,,,,,,,,,,,,,,,,,Coluna L (Sensorial): Luz/Som incomodando (Autismo).
